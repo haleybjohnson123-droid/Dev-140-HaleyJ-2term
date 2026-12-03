@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About &amp; Contact | Haley Johnson</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="nav.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <p class="site-name">Haley Johnson</p>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>About &amp; Contact</h1>
+
+    <div class="split">
+      <section class="panel">
+        <h2>About Me</h2>
+        <p>Placeholder paragraph introducing who I am and why I am studying web development.</p>
+
+        <h3>Education</h3>
+        <ul>
+          <li>Placeholder school and program</li>
+          <li>Placeholder relevant coursework</li>
+        </ul>
+
+        <h3>Interests</h3>
+        <ul>
+          <li>Placeholder interest one</li>
+          <li>Placeholder interest two</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:name@example.com">name@example.com</a></p>
+        <p>GitHub: <a href="https://github.com/haleybjohnson123-droid">haleybjohnson123-droid</a></p>
+
+        <h3>Send a Message</h3>
+        <p>Fields marked (required) must be filled in.</p>
+
+        <div id="error-summary" class="error-summary" role="alert" tabindex="-1" hidden>
+          <h4>Please fix the following:</h4>
+          <ul id="error-list"></ul>
+        </div>
+
+        <p id="form-status" class="form-status" role="status"></p>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <fieldset>
+            <legend>Your details</legend>
+
+            <div class="form-field">
+              <label for="name">Name (required)</label>
+              <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+              <p id="name-error" class="error-message" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label for="email">Email (required)</label>
+              <p id="email-hint" class="hint">For example: name@example.com</p>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hint email-error">
+              <p id="email-error" class="error-message" hidden></p>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Reason for contacting (required)</legend>
+            <div class="radio-group">
+              <div class="radio-option">
+                <input type="radio" id="reason-project" name="reason" value="project" required aria-describedby="reason-error">
+                <label for="reason-project">Project inquiry</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" id="reason-job" name="reason" value="job" aria-describedby="reason-error">
+                <label for="reason-job">Job opportunity</label>
+              </div>
+              <div class="radio-option">
+                <input type="radio" id="reason-other" name="reason" value="other" aria-describedby="reason-error">
+                <label for="reason-other">Other</label>
+              </div>
+            </div>
+            <p id="reason-error" class="error-message" hidden></p>
+          </fieldset>
+
+          <div class="form-field">
+            <label for="message">Message (required)</label>
+            <textarea id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+            <p id="message-error" class="error-message" hidden></p>
+          </div>
+
+          <button type="submit" class="button">Send message</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer">
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="form.js"></script>
+</body>
+</html>

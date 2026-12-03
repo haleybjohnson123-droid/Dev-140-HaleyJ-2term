@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workshop Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Web Development Workshop Registration</h1>
+  </header>
+
+  <main class="container">
+    <p>Fill out the form below to register. Fields marked (required) must be filled in.</p>
+
+    <div id="error-summary" class="error-summary" role="alert" tabindex="-1" hidden>
+      <h2>Please fix the following:</h2>
+      <ul id="error-list"></ul>
+    </div>
+
+    <p id="success-message" class="success-message" role="status"></p>
+
+    <form id="registration-form" novalidate>
+      <fieldset>
+        <legend>Your information</legend>
+
+        <div class="form-field">
+          <label for="full-name">Full name (required)</label>
+          <input type="text" id="full-name" name="fullName" autocomplete="name" required aria-describedby="full-name-error">
+          <p id="full-name-error" class="error-message" hidden></p>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Email (required)</label>
+          <p id="email-hint" class="hint">Example: name@example.com</p>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hint email-error">
+          <p id="email-error" class="error-message" hidden></p>
+        </div>
+
+        <div class="form-field">
+          <label for="phone">Phone number (optional)</label>
+          <p id="phone-hint" class="hint">10 digits. Example: 719-555-0123</p>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" aria-describedby="phone-hint phone-error">
+          <p id="phone-error" class="error-message" hidden></p>
+        </div>
+
+        <div class="form-field">
+          <label for="zip">ZIP code (required)</label>
+          <p id="zip-hint" class="hint">5 digits. Your city and state will be looked up automatically.</p>
+          <input type="text" id="zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" required aria-describedby="zip-hint zip-error zip-result">
+          <p id="zip-error" class="error-message" hidden></p>
+          <p id="zip-result" class="zip-result" aria-live="polite"></p>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Workshop details</legend>
+
+        <div class="form-field">
+          <label for="session">Session (required)</label>
+          <select id="session" name="session" required aria-describedby="session-error">
+            <option value="">Choose a session</option>
+            <option value="html">HTML Basics - Saturday morning</option>
+            <option value="css">CSS Layout - Saturday afternoon</option>
+            <option value="javascript">JavaScript Intro - Sunday morning</option>
+          </select>
+          <p id="session-error" class="error-message" hidden></p>
+        </div>
+
+        <div class="form-field">
+          <label for="comments">Questions or comments (optional)</label>
+          <textarea id="comments" name="comments" rows="4"></textarea>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="button">Register</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

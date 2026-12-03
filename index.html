@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Haley Johnson</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="nav.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <p class="site-name">Haley Johnson</p>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section id="hero">
+      <h1>Haley Johnson</h1>
+      <p>I am a web development student building websites with HTML, CSS, and JavaScript. I focus on clean page structure, layouts that work on any screen size, and sites that everyone can use, including people who rely on a keyboard or screen reader.</p>
+      <p><a href="projects.html" class="button">View my projects</a></p>
+    </section>
+
+    <section class="page-section">
+      <h2>Featured Work</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Portfolio Website</h3>
+          <p>This site. Three pages built from a hand-drawn wireframe, styled with one shared stylesheet, and tested at phone, tablet, and desktop sizes.</p>
+        </article>
+        <article class="card">
+          <h3>Responsive Page Layout</h3>
+          <p>A single-page layout rebuilt with CSS Grid and Flexbox. It changes from one column on phones to two and three columns on larger screens.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible Contact Form</h3>
+          <p>A contact form with grouped fields, clear labels, and error messages that screen readers announce. Errors clear as soon as they are fixed.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li>Semantic HTML</li>
+        <li>CSS Flexbox and Grid</li>
+        <li>Responsive design</li>
+        <li>Web accessibility (WCAG)</li>
+        <li>JavaScript and the DOM</li>
+        <li>Fetch API</li>
+        <li>Git and GitHub</li>
+      </ul>
+    </section>
+
+    <section class="page-section" aria-labelledby="github-heading">
+      <h2 id="github-heading">On GitHub</h2>
+      <div id="github-card" class="github-card" aria-live="polite">
+        <p>Loading GitHub profile...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="github.js"></script>
+</body>
+</html>

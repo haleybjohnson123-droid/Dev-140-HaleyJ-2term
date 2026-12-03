@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Haley Johnson</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="nav.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <p class="site-name">Haley Johnson</p>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Projects</h1>
+    <p class="intro">Projects I built while learning HTML, CSS, and JavaScript. Use the buttons to filter the list by language.</p>
+
+    <section class="page-section" aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Filter Projects</h2>
+      <div class="filter-buttons" role="group" aria-label="Filter projects by language">
+        <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-button" data-filter="html" aria-pressed="false">HTML</button>
+        <button type="button" class="filter-button" data-filter="css" aria-pressed="false">CSS</button>
+        <button type="button" class="filter-button" data-filter="javascript" aria-pressed="false">JavaScript</button>
+      </div>
+      <p id="filter-status" class="filter-status" role="status">Showing all projects: 6.</p>
+    </section>
+
+    <section class="page-section" aria-labelledby="list-heading">
+      <h2 id="list-heading">Project List</h2>
+      <div class="card-grid project-list">
+        <article class="card" data-category="html">
+          <p class="tag">HTML</p>
+          <h3>Semantic HTML Page</h3>
+          <p>A page about learning web development built only with HTML. It uses semantic elements such as header, nav, main, section, article, and footer, a correct h1 to h3 heading order, an image with descriptive alt text, and ordered and unordered lists.</p>
+          <p><a href="https://haleybjohnson123-droid.github.io/lecture-05-and-06-starting-point/">View the Semantic HTML Page</a></p>
+        </article>
+        <article class="card" data-category="css">
+          <p class="tag">CSS</p>
+          <h3>Styled Page with CSS</h3>
+          <p>The same page styled with a separate stylesheet. I used type, class, and ID selectors, set margin, padding, and borders on purpose, and applied a navy and amber color scheme.</p>
+          <p><a href="https://haleybjohnson123-droid.github.io/lecture-05-and-06-starting-point/">View the Styled Page with CSS</a></p>
+        </article>
+        <article class="card" data-category="css">
+          <p class="tag">CSS</p>
+          <h3>Flexbox and Grid Layout</h3>
+          <p>A layout redesign of the styled page. CSS Grid arranges the sections into one, two, or three columns depending on screen width, and Flexbox lines up the header and cards. Two media queries control the changes.</p>
+          <p><a href="https://haleybjohnson123-droid.github.io/lecture-05-and-06-starting-point/">View the Flexbox and Grid Layout</a></p>
+        </article>
+        <article class="card" data-category="html">
+          <p class="tag">HTML</p>
+          <h3>Portfolio Website</h3>
+          <p>This three-page site. I planned it with a wireframe, built the structure in HTML, styled it with a shared stylesheet and Google Fonts, and made it responsive. I checked every page with WAVE and fixed all errors and contrast problems.</p>
+          <p><a href="https://github.com/haleybjohnson123-droid/portfolio-milestone-1">View the Portfolio Website code on GitHub</a></p>
+        </article>
+        <article class="card" data-category="javascript">
+          <p class="tag">JavaScript</p>
+          <h3>Interactive Portfolio Features</h3>
+          <p>JavaScript added to this site: a mobile menu button, the project filter on this page, and a GitHub profile card on the home page that loads live data with the Fetch API and shows a message if the request fails.</p>
+          <p><a href="https://github.com/haleybjohnson123-droid/portfolio-milestone-1">View the Interactive Portfolio Features code on GitHub</a></p>
+        </article>
+        <article class="card" data-category="javascript">
+          <p class="tag">JavaScript</p>
+          <h3>Workshop Registration Form</h3>
+          <p>A registration form with JavaScript validation. It checks for empty required fields and for correct email and ZIP code formats, and it looks up the city and state for a ZIP code with a free public API.</p>
+          <p><a href="https://github.com/haleybjohnson123-droid">View my GitHub profile</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="filter.js"></script>
+</body>
+</html>

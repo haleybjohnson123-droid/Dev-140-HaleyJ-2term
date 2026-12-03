@@ -1,0 +1,551 @@
+/* Portfolio - Milestone 4
+   Palette (from Milestone 1 wireframe):
+     Navy      #1F3A5F  header, headings
+     Off-white #F7F7F5  background
+     Amber     #D98E04  buttons, borders, accents (never as text on light backgrounds)
+     Light amber #F0A92B text on navy (active/hover nav links, focus outline on navy)
+     Charcoal  #2B2B2B  body text
+   Fonts (Google Fonts): Merriweather (headings), Source Sans 3 (body)
+   Spacing system: multiples of 8px
+   Layout is mobile-first; media queries at 768px and 1200px change the layout.
+*/
+
+:root {
+  --navy: #1F3A5F;
+  --offwhite: #F7F7F5;
+  --amber: #D98E04;
+  --amber-light: #F0A92B;
+  --error: #B00020;
+  --error-bg: #FDECEE;
+  --success: #1E6B34;
+  --input-border: #767676;
+  --hint: #555555;
+  --charcoal: #2B2B2B;
+  --white: #FFFFFF;
+  --border: #DDDDDD;
+
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-6: 48px;
+
+  --font-heading: "Merriweather", Georgia, serif;
+  --font-body: "Source Sans 3", Arial, sans-serif;
+}
+
+/* ---------- Type selectors ---------- */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--offwhite);
+  color: var(--charcoal);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: var(--navy);
+  line-height: 1.3;
+  margin: 0 0 var(--space-2);
+}
+
+h1 {
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  padding-bottom: var(--space-1);
+  border-bottom: 2px solid var(--amber);
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+p {
+  margin: 0 0 var(--space-2);
+}
+
+a {
+  color: var(--navy);
+}
+
+a:hover {
+  color: var(--navy);
+  text-decoration-thickness: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+
+ul {
+  margin: 0 0 var(--space-2);
+  padding-left: var(--space-3);
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: var(--space-1);
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: var(--space-1);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  border: 1px solid var(--input-border);
+  border-radius: 4px;
+}
+
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border: 2px solid var(--error);
+}
+
+/* ---------- ID selectors ---------- */
+
+#site-header {
+  background-color: var(--navy);
+  border-bottom: 4px solid var(--amber);
+}
+
+#hero {
+  padding: var(--space-4) 0;
+}
+
+#hero p {
+  font-size: 1.125rem;
+}
+
+#site-footer {
+  background-color: var(--navy);
+  color: var(--offwhite);
+  text-align: center;
+  padding: var(--space-3) var(--space-2);
+  margin-top: var(--space-6);
+}
+
+#site-footer p {
+  margin: 0;
+}
+
+/* ---------- Class selectors ---------- */
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-2);
+}
+
+/* Header: flex container with two items (site name and nav).
+   Stacked on mobile, side by side from 768px up. */
+.header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: var(--space-2);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.main-nav {
+  width: 100%;
+}
+
+/* Menu button: only shown on small screens when JavaScript is running.
+   Without JavaScript the nav stays visible. */
+.nav-toggle {
+  display: none;
+  background-color: transparent;
+  color: var(--offwhite);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: var(--space-1) var(--space-2);
+  border: 2px solid var(--amber-light);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nav-toggle:hover,
+.nav-toggle[aria-expanded="true"] {
+  background-color: var(--amber-light);
+  color: var(--navy);
+}
+
+@media (max-width: 767px) {
+  .js .nav-toggle {
+    display: inline-block;
+  }
+
+  .js .main-nav:not(.is-open) {
+    display: none;
+  }
+}
+
+.site-name {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  color: var(--offwhite);
+}
+
+/* Nav: flex container with three links. */
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.nav-list a {
+  display: block;
+  color: var(--offwhite);
+  text-decoration: none;
+  padding: var(--space-1) 0;
+}
+
+.nav-list a:hover,
+.nav-list a.active {
+  color: var(--amber-light);
+}
+
+.nav-list a.active {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
+#site-header :focus-visible {
+  outline-color: var(--amber-light);
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-2);
+  top: -100px;
+  background-color: var(--white);
+  color: var(--navy);
+  padding: var(--space-1) var(--space-2);
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: var(--space-2);
+}
+
+.page-section {
+  margin-bottom: var(--space-4);
+}
+
+.intro {
+  font-size: 1.125rem;
+  margin-bottom: var(--space-4);
+}
+
+/* Card grid: one column on mobile, more columns on wider screens. */
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+}
+
+.card {
+  background-color: var(--white);
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--amber);
+  border-radius: 4px;
+}
+
+.card p:last-child {
+  margin-bottom: 0;
+}
+
+/* Skills: flex container with four items that wrap. */
+.skill-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.skill-list li {
+  background-color: var(--navy);
+  color: var(--offwhite);
+  padding: var(--space-1) var(--space-2);
+  border-radius: 4px;
+}
+
+.button {
+  display: inline-block;
+  background-color: var(--amber);
+  color: var(--charcoal);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: var(--space-1) var(--space-3);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button:hover,
+.button:focus {
+  background-color: var(--navy);
+  color: var(--offwhite);
+}
+
+/* About page: flex container with two panels.
+   Stacked on mobile and tablet, side by side at desktop. */
+.split {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.panel {
+  flex: 1;
+  background-color: var(--white);
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+/* ---------- Contact form ---------- */
+
+.contact-form fieldset {
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  margin: 0 0 var(--space-3);
+  padding: var(--space-2);
+}
+
+.contact-form legend {
+  font-weight: 600;
+  color: var(--navy);
+  padding: 0 var(--space-1);
+}
+
+.form-field {
+  margin-bottom: var(--space-2);
+}
+
+.hint {
+  color: var(--hint);
+  font-size: 0.9rem;
+  margin: 0 0 var(--space-1);
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.radio-option input {
+  width: auto;
+  margin: 0;
+}
+
+.radio-option label {
+  margin: 0;
+  font-weight: 400;
+}
+
+.error-message {
+  color: var(--error);
+  font-weight: 600;
+  margin: var(--space-1) 0 0;
+}
+
+.error-summary {
+  background-color: var(--error-bg);
+  border: 2px solid var(--error);
+  border-radius: 4px;
+  padding: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.error-summary h4 {
+  margin: 0 0 var(--space-1);
+  color: var(--error);
+}
+
+.error-summary ul {
+  margin: 0;
+}
+
+.error-summary a {
+  color: var(--error);
+}
+
+.form-status {
+  color: var(--success);
+  font-weight: 600;
+  margin: 0;
+}
+
+.form-status:empty {
+  display: none;
+}
+
+/* ---------- Project filter ---------- */
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  margin-bottom: var(--space-2);
+}
+
+.filter-button {
+  background-color: var(--white);
+  color: var(--navy);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  padding: var(--space-1) var(--space-2);
+  border: 2px solid var(--navy);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.filter-button:hover {
+  background-color: var(--offwhite);
+}
+
+.filter-button[aria-pressed="true"] {
+  background-color: var(--navy);
+  color: var(--offwhite);
+}
+
+.filter-status {
+  color: var(--hint);
+  margin: 0;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--navy);
+  background-color: var(--offwhite);
+  border: 1px solid var(--navy);
+  border-radius: 4px;
+  padding: 0 var(--space-1);
+  margin-bottom: var(--space-1);
+}
+
+.card[hidden] {
+  display: none;
+}
+
+/* ---------- GitHub card ---------- */
+
+.github-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  background-color: var(--white);
+  padding: var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.github-card p {
+  margin: 0 0 var(--space-1);
+}
+
+.github-avatar {
+  border-radius: 50%;
+  border: 2px solid var(--navy);
+}
+
+.github-name {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  color: var(--navy);
+}
+
+/* ---------- Tablet: 768px and up ---------- */
+
+@media (min-width: 768px) {
+  .header-inner {
+    flex-wrap: nowrap;
+  }
+
+  .main-nav {
+    width: auto;
+  }
+
+  .nav-list {
+    flex-direction: row;
+    gap: var(--space-3);
+  }
+
+  .radio-group {
+    flex-direction: row;
+    gap: var(--space-3);
+  }
+
+  .container {
+    padding: var(--space-4) var(--space-3);
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Desktop: 1200px and up ---------- */
+
+@media (min-width: 1200px) {
+  .card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .card-grid.two-col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .split {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  #hero {
+    padding: var(--space-6) 0;
+  }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Haley Johnson</title>
+  <script>document.documentElement.classList.add("js");</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="nav.js" defer></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header">
+    <div class="header-inner">
+      <p class="site-name">Haley Johnson</p>
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+      <nav id="main-nav" class="main-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="about.html">About &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <h1>Projects</h1>
+    <p class="intro">A selection of work completed for this course and on my own.</p>
+
+    <section class="page-section" aria-labelledby="filter-heading">
+      <h2 id="filter-heading">Filter Projects</h2>
+      <div class="filter-buttons" role="group" aria-label="Filter projects by type">
+        <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-button" data-filter="course" aria-pressed="false">Course</button>
+        <button type="button" class="filter-button" data-filter="personal" aria-pressed="false">Personal</button>
+      </div>
+      <p id="filter-status" class="filter-status" role="status">Showing all projects: 4.</p>
+    </section>
+
+    <section class="page-section" aria-labelledby="list-heading">
+      <h2 id="list-heading">Project List</h2>
+      <div class="card-grid two-col project-list">
+        <article class="card" data-category="course">
+          <p class="tag">Course</p>
+          <h3>Semantic HTML Page</h3>
+          <p>Placeholder summary of the project, the tools used, and what I learned.</p>
+          <p><a href="https://haleybjohnson123-droid.github.io/lecture-05-and-06-starting-point/">View the Semantic HTML Page project</a></p>
+        </article>
+        <article class="card" data-category="course">
+          <p class="tag">Course</p>
+          <h3>Styled Page with CSS</h3>
+          <p>Placeholder summary of the project, the tools used, and what I learned.</p>
+          <p><a href="https://haleybjohnson123-droid.github.io/lecture-05-and-06-starting-point/">View the Styled Page with CSS project</a></p>
+        </article>
+        <article class="card" data-category="personal">
+          <p class="tag">Personal</p>
+          <h3>Personal Project One</h3>
+          <p>Placeholder summary of the project, the tools used, and what I learned.</p>
+        </article>
+        <article class="card" data-category="personal">
+          <p class="tag">Personal</p>
+          <h3>Personal Project Two</h3>
+          <p>Placeholder summary of the project, the tools used, and what I learned.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <p>&copy; 2026 Haley Johnson</p>
+  </footer>
+
+  <script src="filter.js"></script>
+</body>
+</html>

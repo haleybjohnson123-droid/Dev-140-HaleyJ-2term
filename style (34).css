@@ -1,0 +1,163 @@
+/* Workshop Registration Form
+   Navy #1F3A5F, amber #D98E04, off-white #F7F7F5, charcoal #2B2B2B
+   All text colors meet WCAG AA contrast. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #F7F7F5;
+  color: #2B2B2B;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+.site-header {
+  background-color: #1F3A5F;
+  color: #F7F7F5;
+  padding: 24px 16px;
+  border-bottom: 4px solid #D98E04;
+}
+
+.site-header h1 {
+  max-width: 640px;
+  margin: 0 auto;
+  font-size: 1.5rem;
+}
+
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+fieldset {
+  background-color: #FFFFFF;
+  border: 1px solid #DDDDDD;
+  border-radius: 4px;
+  margin: 0 0 24px;
+  padding: 16px 24px 8px;
+}
+
+legend {
+  font-weight: bold;
+  color: #1F3A5F;
+  padding: 0 8px;
+}
+
+.form-field {
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.hint {
+  color: #555555;
+  font-size: 0.9rem;
+  margin: 0 0 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  border: 1px solid #767676;
+  border-radius: 4px;
+  background-color: #FFFFFF;
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #1F3A5F;
+  outline-offset: 2px;
+}
+
+[aria-invalid="true"] {
+  border: 2px solid #B00020;
+}
+
+.error-message {
+  color: #B00020;
+  font-weight: bold;
+  margin: 4px 0 0;
+}
+
+.error-summary {
+  background-color: #FDECEE;
+  border: 2px solid #B00020;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.error-summary h2 {
+  margin: 0 0 8px;
+  font-size: 1.125rem;
+  color: #B00020;
+}
+
+.error-summary ul {
+  margin: 0;
+}
+
+.error-summary a {
+  color: #B00020;
+}
+
+.success-message {
+  color: #1E6B34;
+  font-weight: bold;
+}
+
+.success-message:empty {
+  display: none;
+}
+
+.zip-result {
+  margin: 4px 0 0;
+  color: #1F3A5F;
+}
+
+.zip-result:empty {
+  display: none;
+}
+
+.button {
+  background-color: #D98E04;
+  color: #2B2B2B;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 8px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #1F3A5F;
+  color: #F7F7F5;
+}
+
+.site-footer {
+  background-color: #1F3A5F;
+  color: #F7F7F5;
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+}
+
+.site-footer p {
+  margin: 0;
+}

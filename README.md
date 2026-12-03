@@ -6,9 +6,22 @@
 - **CSS styling:** one shared stylesheet, responsive at 320px, 768px, and 1200px.
 - **WAVE:** all three pages checked, zero errors (see Accessibility Fixes below).
 - **JavaScript:** mobile menu, project filter, contact form validation, and GitHub profile card.
-- **Live site:** https://haleybjohnson123-droid.github.io/portfolio-milestone-1/
+- **Live site:** https://haleybjohnson123-droid.github.io/Dev-140-HaleyJ-2term/
 
-Still to finish for the final portfolio: the About Me section on `about.html`.
+## Repository Layout
+
+The top level of this repository is the current portfolio (Capstone Draft), which GitHub Pages serves as the live site. Each earlier assignment is kept in its own folder so its pages load their own CSS and JavaScript:
+
+| Folder | Assignment |
+|---|---|
+| `homework-1/` | Homework 1: Semantic HTML page |
+| `homework-2/` | Homework 2: CSS styling |
+| `homework-3/` | Homework 3: Flexbox and Grid layout |
+| `milestone-1/` | Milestone 1: Wireframe and HTML skeleton |
+| `milestone-2/` | Milestone 2: CSS and responsive design |
+| `milestone-3/` | Milestone 3: Accessibility and accessible form |
+| `milestone-4/` | Milestone 4: JavaScript interactions |
+| `week-5-form/` | Week 5: Form validation and fetch |
 
 ## Project Overview
 

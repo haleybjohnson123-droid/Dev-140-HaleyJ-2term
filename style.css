@@ -81,10 +81,16 @@ h3 {
 
 p {
   margin: 0 0 var(--space-2);
+  overflow-wrap: break-word;
 }
 
 a {
   color: #DDD6FE;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 a:hover {
@@ -211,7 +217,7 @@ textarea[aria-invalid="true"] {
   font-weight: 600;
   padding: var(--space-1) var(--space-2);
   border: 2px solid var(--amber-light);
-  border-radius: 4px;
+  border-radius: 999px;
   cursor: pointer;
 }
 
@@ -395,7 +401,7 @@ textarea[aria-invalid="true"] {
 
 .contact-form legend {
   font-weight: 600;
-  color: var(--navy);
+  color: var(--amber-light);
   padding: 0 var(--space-1);
 }
 
@@ -552,6 +558,62 @@ textarea[aria-invalid="true"] {
   font-family: var(--font-heading);
   font-size: 1.125rem;
   color: var(--amber-light);
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: var(--space-3) var(--space-2);
+  }
+
+  #hero {
+    min-height: 0;
+    padding: var(--space-4) var(--space-2);
+  }
+
+  h1 {
+    font-size: clamp(2.25rem, 12vw, 3.25rem);
+  }
+
+  .header-inner {
+    padding: var(--space-1) var(--space-2);
+  }
+
+  .main-nav {
+    padding-top: var(--space-1);
+  }
+
+  .card,
+  .panel,
+  .github-card {
+    padding: var(--space-2);
+  }
+
+  .contact-form fieldset {
+    min-width: 0;
+    padding: var(--space-1);
+  }
+
+  .filter-buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filter-button {
+    min-height: 44px;
+  }
+
+  input,
+  textarea {
+    font-size: 16px;
+  }
+
+  .github-card {
+    align-items: flex-start;
+  }
+
+  .github-avatar {
+    width: 72px;
+  }
 }
 
 #site-footer {

@@ -60,6 +60,7 @@ h3 {
   font-family: var(--font-heading);
   color: #E5D5FA;
   line-height: 1.3;
+  font-weight: 700;
   margin: 0 0 var(--space-2);
 }
 
@@ -77,6 +78,7 @@ h2 {
 
 h3 {
   font-size: 1.125rem;
+  letter-spacing: -0.01em;
 }
 
 p {
@@ -112,6 +114,20 @@ label {
   display: block;
   font-weight: 600;
   margin-bottom: var(--space-1);
+}
+
+.nav-toggle,
+.nav-list a,
+.button,
+.filter-button,
+.skill-list li,
+.tag,
+.github-name,
+.contact-form legend,
+.form-status,
+.error-message {
+  font-family: var(--font-body);
+  letter-spacing: 0.01em;
 }
 
 input,
@@ -241,7 +257,8 @@ textarea[aria-invalid="true"] {
   margin: 0;
   font-family: var(--font-heading);
   font-size: 1.125rem;
-  letter-spacing: 0.025em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
   color: var(--offwhite);
 }
 

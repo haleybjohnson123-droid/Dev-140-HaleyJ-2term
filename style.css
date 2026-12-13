@@ -1,28 +1,29 @@
-/* Portfolio - Milestone 4
-   Palette (from Milestone 1 wireframe):
-     Navy      #1F3A5F  header, headings
-     Off-white #F7F7F5  background
-     Amber     #D98E04  buttons, borders, accents (never as text on light backgrounds)
-     Light amber #F0A92B text on navy (active/hover nav links, focus outline on navy)
-     Charcoal  #2B2B2B  body text
+/* Portfolio - Dark, Moody Palette
+     Ink       #111827  page background
+     Deep navy #0B1020  header and footer
+     Surface   #1F2937  cards and panels
+     Plum      #C4A7E7  accents and interactive emphasis
+     Light text #F8FAFC
+     Muted text #CBD5E1
    Fonts (Google Fonts): Merriweather (headings), Source Sans 3 (body)
    Spacing system: multiples of 8px
    Layout is mobile-first; media queries at 768px and 1200px change the layout.
 */
 
 :root {
-  --navy: #1F3A5F;
-  --offwhite: #F7F7F5;
-  --amber: #D98E04;
-  --amber-light: #F0A92B;
-  --error: #B00020;
-  --error-bg: #FDECEE;
-  --success: #1E6B34;
-  --input-border: #767676;
-  --hint: #555555;
-  --charcoal: #2B2B2B;
-  --white: #FFFFFF;
-  --border: #DDDDDD;
+  --navy: #0B1020;
+  --offwhite: #F8FAFC;
+  --amber: #C4A7E7;
+  --amber-light: #E5D5FA;
+  --error: #FCA5A5;
+  --error-bg: #3F1D24;
+  --success: #86EFAC;
+  --input-border: #94A3B8;
+  --hint: #CBD5E1;
+  --charcoal: #F8FAFC;
+  --white: #1F2937;
+  --border: #4B5563;
+  --page-bg: #111827;
 
   --space-1: 8px;
   --space-2: 16px;
@@ -42,7 +43,7 @@
 
 body {
   margin: 0;
-  background-color: var(--offwhite);
+  background-color: var(--page-bg);
   color: var(--charcoal);
   font-family: var(--font-body);
   font-size: 16px;
@@ -53,7 +54,7 @@ h1,
 h2,
 h3 {
   font-family: var(--font-heading);
-  color: var(--navy);
+  color: #E5D5FA;
   line-height: 1.3;
   margin: 0 0 var(--space-2);
 }
@@ -77,16 +78,16 @@ p {
 }
 
 a {
-  color: var(--navy);
+  color: #DDD6FE;
 }
 
 a:hover {
-  color: var(--navy);
+  color: #FFFFFF;
   text-decoration-thickness: 3px;
 }
 
 :focus-visible {
-  outline: 3px solid var(--navy);
+  outline: 3px solid var(--amber-light);
   outline-offset: 2px;
 }
 
@@ -107,8 +108,10 @@ textarea {
   padding: var(--space-1);
   font-family: var(--font-body);
   font-size: 1rem;
+  color: var(--charcoal);
+  background-color: #111827;
   border: 1px solid var(--input-border);
-  border-radius: 4px;
+  border-radius: 6px;
 }
 
 input[aria-invalid="true"],
@@ -242,9 +245,10 @@ textarea[aria-invalid="true"] {
   position: absolute;
   left: var(--space-2);
   top: -100px;
-  background-color: var(--white);
+  background-color: var(--amber-light);
   color: var(--navy);
   padding: var(--space-1) var(--space-2);
+  font-weight: 600;
   z-index: 10;
 }
 
@@ -273,7 +277,8 @@ textarea[aria-invalid="true"] {
   padding: var(--space-3);
   border: 1px solid var(--border);
   border-top: 4px solid var(--amber);
-  border-radius: 4px;
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
 }
 
 .card p:last-child {
@@ -299,7 +304,7 @@ textarea[aria-invalid="true"] {
 .button {
   display: inline-block;
   background-color: var(--amber);
-  color: var(--charcoal);
+  color: var(--navy);
   font-family: var(--font-body);
   font-size: 1rem;
   font-weight: 600;
@@ -312,8 +317,8 @@ textarea[aria-invalid="true"] {
 
 .button:hover,
 .button:focus {
-  background-color: var(--navy);
-  color: var(--offwhite);
+  background-color: var(--amber-light);
+  color: var(--navy);
 }
 
 /* About page: flex container with two panels.
@@ -329,7 +334,8 @@ textarea[aria-invalid="true"] {
   background-color: var(--white);
   padding: var(--space-3);
   border: 1px solid var(--border);
-  border-radius: 4px;
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
 }
 
 /* ---------- Contact form ---------- */
@@ -438,7 +444,8 @@ textarea[aria-invalid="true"] {
 }
 
 .filter-button:hover {
-  background-color: var(--offwhite);
+  background-color: #303B4D;
+  color: var(--offwhite);
 }
 
 .filter-button[aria-pressed="true"] {

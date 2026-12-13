@@ -299,6 +299,26 @@ textarea[aria-invalid="true"] {
   margin-bottom: var(--space-4);
 }
 
+.home-page .page-section {
+  margin-bottom: var(--space-6);
+}
+
+.home-page .page-section:last-child {
+  margin-bottom: 0;
+}
+
+.home-page .page-section h2 {
+  margin-bottom: var(--space-3);
+}
+
+.home-page .card h3 {
+  margin-bottom: var(--space-1);
+}
+
+.home-page .skill-list {
+  margin-bottom: 0;
+}
+
 .intro {
   font-size: 1.125rem;
   margin-bottom: var(--space-4);
@@ -562,12 +582,21 @@ textarea[aria-invalid="true"] {
 
 @media (max-width: 767px) {
   .container {
-    padding: var(--space-3) var(--space-2);
+    padding: var(--space-2) var(--space-2) var(--space-4);
   }
 
   #hero {
     min-height: 0;
     padding: var(--space-4) var(--space-2);
+    margin-bottom: var(--space-4);
+  }
+
+  .home-page .page-section {
+    margin-bottom: var(--space-4);
+  }
+
+  .home-page .page-section h2 {
+    margin-bottom: var(--space-2);
   }
 
   h1 {

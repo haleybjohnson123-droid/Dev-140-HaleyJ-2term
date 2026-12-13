@@ -5,7 +5,7 @@
      Plum      #C4A7E7  accents and interactive emphasis
      Light text #F8FAFC
      Muted text #CBD5E1
-   Fonts (Google Fonts): Merriweather (headings), Source Sans 3 (body)
+   Fonts (Google Fonts): Cormorant Garamond (headings), DM Sans (body)
    Spacing system: multiples of 8px
    Layout is mobile-first; media queries at 768px and 1200px change the layout.
 */
@@ -33,8 +33,8 @@
   --space-4: 32px;
   --space-6: 48px;
 
-  --font-heading: "Merriweather", Georgia, serif;
-  --font-body: "Source Sans 3", Arial, sans-serif;
+  --font-heading: "Cormorant Garamond", "Times New Roman", serif;
+  --font-body: "DM Sans", Arial, sans-serif;
 }
 
 /* ---------- Type selectors ---------- */

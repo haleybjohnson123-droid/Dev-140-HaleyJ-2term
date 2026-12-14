@@ -427,6 +427,16 @@ textarea[aria-invalid="true"] {
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
 }
 
+.about-photo {
+  display: block;
+  width: 100%;
+  max-width: 260px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  margin-bottom: var(--space-3);
+}
+
 /* ---------- Contact form ---------- */
 
 .contact-form fieldset {

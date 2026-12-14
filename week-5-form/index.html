@@ -9,6 +9,9 @@
 <body>
   <header class="site-header">
     <h1>Web Development Workshop Registration</h1>
+    <nav aria-label="Back to portfolio">
+      <a href="../projects.html">Back to Projects</a>
+    </nav>
   </header>
 
   <main class="container">
@@ -21,7 +24,9 @@
 
     <p id="success-message" class="success-message" role="status"></p>
 
-    <form id="registration-form" novalidate>
+    <h2 id="registration-details-heading">Registration Details</h2>
+
+    <form id="registration-form" aria-labelledby="registration-details-heading" novalidate>
       <fieldset>
         <legend>Your information</legend>
 

@@ -608,6 +608,10 @@ textarea[aria-invalid="true"] {
 }
 
 @media (max-width: 767px) {
+  body {
+    min-width: 320px;
+  }
+
   .container {
     padding: var(--space-2) var(--space-2) var(--space-4);
   }
